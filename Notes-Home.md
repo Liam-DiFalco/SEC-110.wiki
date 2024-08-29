@@ -1,1 +1,1 @@
-Hehe
+[Week 1 Notes](https://github.com/Liam-DiFalco/SEC-110/wiki/Week-1-Notes)
