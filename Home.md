@@ -1,5 +1,5 @@
 # SEC-110 - Cybersecurity Fundamentals - Fall 2024 
-### - This wiki will contain notes and tech journals for this intro level class
+### - This wiki will contain notes and tech journals for this intro level class - Taught by Syed Ali
 ### - I am taking this as a filler for my minor at Champlain College
 
 -------------------------------
