@@ -6,7 +6,7 @@
 
 [Tech Journals](https://github.com/Liam-DiFalco/SEC-110/wiki/Tech-Journals-Home)
 
--------------------------------
+
 
 [Notes](https://github.com/Liam-DiFalco/SEC-110/wiki/Notes-Home)
 
