@@ -25,6 +25,8 @@ what
 
 A type of phishing attack is a business email compromise (BEC) that take advantage of electronically making payments or transferring funds
 * Request for funds appear to come from legitimate source
+
 Phishing is considered to be one of the largest and most consequential cyber threats facing both enterprises and consumers
+
 Social Engineering Impersonation is masquerading as a real or fictitious character and then playing out the role of that person on a target.
 One type of impersonation is brand impersonation where a threat actor pretends to build immediate recognition and trust.
