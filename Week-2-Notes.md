@@ -47,3 +47,30 @@ The following are other means by which a threat actor can gather valuble informa
 * **Google Dorking** uses advanced google search techniques to look for information that unsuspecting victims have carelessly posted on the web.
 * **Shoulder surfing** Occurs when a user casually observes someone enter secret information without drawing attention to themselves.
 
+### Perimeter defenses
+
+Some organizations have used **"Industrial camouflage"** to make the physical presence of a building as nondescript as possible
+
+Perimeter defenses must be used to restrict access
+
+this type of defense include physical and digital barriers, security guards, sensors, security buffers and locks
+
+### Barriers
+**fencing** is usually a tall permanent structure to keep out unauthorized personnel.
+* Most modern perimeter security consists of a fence equipted with other deterrents.
+A *bollard** is a short but sturdy vertical post that is uses as a vehicular traffic barricade to prevent a car from "ramming" into a secure area.
+
+### Security Gaurds
+Human **security gaurds** who patrol and monitor restricted areas are an active security defense
+* two security guards are requred for higher levels of protection (two-person integrity/control).
+Often guards monitor activity captured by video surveillance cameras
+* High-end video surveillance cameras send alerts and begin recording when they detect movement or identify a suspicious object.
+Drones, called unmanned aerial vehicles are being used for monitoring activity.
+**hotspots** are areas where if someone enters that area it activates security devices like cameras and so on. This can save on storage space as it would not be recording during non active times. 
+Many cameras have the ability to monitor the temperature of a certain area, this is useful to detect and manage fires and other phenomenon like that
+
+### Sensors
+An Infrared (IR) **sensor** is an electronic device that can measure and detect IR in the surrounding area.
+A Technology that can be used to monitor a large area in a microwave sensor, which uses high-frequency radio waves and functions similarly to radar.
+Ultrasonic sensor can measure how far away a target object is located.
+* They are not as susceptible to interference by smoke, gas and other airborne particles.
