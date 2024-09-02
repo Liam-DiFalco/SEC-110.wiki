@@ -57,20 +57,56 @@ this type of defense include physical and digital barriers, security guards, sen
 
 ### Barriers
 **fencing** is usually a tall permanent structure to keep out unauthorized personnel.
-* Most modern perimeter security consists of a fence equipted with other deterrents.
-A *bollard** is a short but sturdy vertical post that is uses as a vehicular traffic barricade to prevent a car from "ramming" into a secure area.
 
-### Security Gaurds
-Human **security gaurds** who patrol and monitor restricted areas are an active security defense
-* two security guards are requred for higher levels of protection (two-person integrity/control).
+* Most modern perimeter security consists of a fence equipped with other deterrents.
+
+A **bollard** is a short but sturdy vertical post that is uses as a vehicular traffic barricade to prevent a car from "ramming" into a secure area.
+
+### Security Guards
+Human **security guards** who patrol and monitor restricted areas are an active security defense
+
+* two security guards are required for higher levels of protection (two-person integrity/control).
 Often guards monitor activity captured by video surveillance cameras
+
 * High-end video surveillance cameras send alerts and begin recording when they detect movement or identify a suspicious object.
+
 Drones, called unmanned aerial vehicles are being used for monitoring activity.
+
 **hotspots** are areas where if someone enters that area it activates security devices like cameras and so on. This can save on storage space as it would not be recording during non active times. 
 Many cameras have the ability to monitor the temperature of a certain area, this is useful to detect and manage fires and other phenomenon like that
 
 ### Sensors
 An Infrared (IR) **sensor** is an electronic device that can measure and detect IR in the surrounding area.
+
 A Technology that can be used to monitor a large area in a microwave sensor, which uses high-frequency radio waves and functions similarly to radar.
+
 Ultrasonic sensor can measure how far away a target object is located.
 * They are not as susceptible to interference by smoke, gas and other airborne particles.
+
+### Security Buffers
+A **buffer** serves as a protective barrier to provide an additional layer of security to keep intruders from entering areas but still show approved personnel
+* A **mantrap** is a security buffer where a user shows credentials to open the first door where the credentials to open the first door where their credentials can be checked before a second door that they must pass through is unlocked
+
+In areas in which medium security is needed, a **reception area** can be used.
+
+In areas of low security, a generic **waiting room** can be used instead.
+
+### Locks
+An electronic lock can be programmed to allow individual codes or RFID Keycards to be valid during specific times, as well as who and what code was used and when.
+
+### Preventing data leakage
+Another means of physical security applies to preventing important data from escaping (leakage)
+
+The following physical controls can be applied: 
+* Faraday cage and protected cable distribution systems.
+
+### Faraday Cage
+Electronic devices emit electromagnetic fields which can result in interference called electromagnetic interference (EMI)
+* Unauthorized persons could detect and read these electromagnetic signals.
+
+A Faraday cage is a metallic enclosure that prevents the entry or escape of an electromagnetic field.
+
+Lightweight and portable Faraday bags made of special materials can be used to shield portable devices.
+
+### Protected Distribution System
+**Protected distribution system (PDS)** is a system of cable conduits used to protect classified information transmistted between two secure areas ---------- **TO BE CONTINUED!!!!!!**
