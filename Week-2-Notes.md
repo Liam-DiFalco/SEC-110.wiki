@@ -109,4 +109,21 @@ A Faraday cage is a metallic enclosure that prevents the entry or escape of an e
 Lightweight and portable Faraday bags made of special materials can be used to shield portable devices.
 
 ### Protected Distribution System
-**Protected distribution system (PDS)** is a system of cable conduits used to protect classified information transmistted between two secure areas ---------- **TO BE CONTINUED!!!!!!**
+**Protected distribution system (PDS)** is a system of cable conduits used to protect classified information transmistted between two secure areas.
+
+There are two types of PDS's are commonly used:
+* In a **hardened Carrier PDS,** the data cables are installed in a conduit that is constructed of special electrical metallic tubing
+* In an **alarmed carrier PDS,** the carrier system is developed with specialized optical fiber in the conduit that can sense acoustic vibrations that occur when an intruder attempts to gein access to the cables, whihc triggers an alarm.
+
+### Data Controls
+It is imperitive to have adequeste controls in place to protect data
+
+Protecting data involves knowing the different classifications and type of data and the consequences of a data breach, and controls for protecting data.
+
+### Types of data
+
+* Regulated data is that which external stipulations are placed on it regarding who can see and use the data and in what contexts
+* Intellectual Property is an invention or a work that is the result of creativity
+* trade secret data is enterprise data that is undisclosed
+* Legal Information is general factual information about the law and the legal process
+* Financial information is data about the monetary transaction of an enterprise
