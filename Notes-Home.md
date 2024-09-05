@@ -7,4 +7,4 @@
 - buh
 
 ### **[Week 2 Notes](https://github.com/Liam-DiFalco/SEC-110/wiki/Week-3-Notes)**
--buh
+- buh
