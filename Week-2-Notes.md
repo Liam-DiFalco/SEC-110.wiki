@@ -122,8 +122,40 @@ Protecting data involves knowing the different classifications and type of data 
 
 ### Types of data
 
-* Regulated data is that which external stipulations are placed on it regarding who can see and use the data and in what contexts
-* Intellectual Property is an invention or a work that is the result of creativity
-* trade secret data is enterprise data that is undisclosed
-* Legal Information is general factual information about the law and the legal process
-* Financial information is data about the monetary transaction of an enterprise
+* **Regulated data** is that which external stipulations are placed on it regarding who can see and use the data and in what contexts
+* **Intellectual Property** is an invention or a work that is the result of creativity
+* **trade secret** data is enterprise data that is undisclosed
+* **Legal Information** is general factual information about the law and the legal process
+* **Financial information** is data about the monetary transaction of an enterprise
+
+* **Human-readable data**is that which a person can read and interpret
+* **Non-human-readable data** (also called machine-readable) is data that a device can “interpret” and in its native state is not readily understood by a person
+
+### Data Breach Consequences
+The following are possible consequences to an organization that have a data breach: 
+* Reputation Damage
+* IP theft
+* Fines
+
+### Protecting Data
+Several general considerations about data should be taking into account prior to creating data controls.
+
+The first consideration is the **data state** or its condition
+
+The following are three states in which you may reside:
+* Data in processing 
+* Data in transit
+* Data at rest
+
+Another consideration
+* **Geolocation** is a term encompassing all techniques that identify the datas location
+* **Data sovereignty** is the country-specific requirements that apply to data
+  * Data is subject to the laws of the country in which it is collected or processed.
+
+### Data Security Methods
+Techniques to enhance the protection of data include the following:
+* Data minimization
+* Data Masking
+* Tokenization
+* Restrictions
+* Segmentation
