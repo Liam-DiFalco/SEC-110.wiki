@@ -2,7 +2,8 @@
 - Application attacks look for bulnerabilities in the application to manipulate the application in order to compromise it
 - Application attacks frequency to result in privilege escalation, which allows the attacker to gain illicit access to elevated righs or priveleges beyond what is entitled for a user.
 
-**Application Attacks*
+**Application Attacks**
+
 - A common type of attack is an application attack directed at programs running on Internet web servers, known as web-based attacks
 - A web server provides services that are implemented as 'web applications' thorough software applications running on the server
 - Web-based attacks frequently result in directory traversal
