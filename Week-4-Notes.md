@@ -36,3 +36,17 @@ There are three types of monitoring and response systems for endpoint computers
 Endpoint detection and response (EDR) tools can aggregate data from multiple endpoint computers to a centralized database so that security professional can further investigate and gain a better picture of events
 - EDR tools can perform more sophisticated analytics that identify patterns an detect anomalies
   * This can help detect unusual or unrecognized activities by performing baseline comparisons of normal behaviour.
+
+**Hardening Endpoints**
+
+Hardening endpoints involved patch management and OS protections
+
+- Effective patch management involves two types of patch management tools to administer patches
+  * Patch distribution using automated management tools
+  * Patch reception in Microsoft Windows 11 can be delayed from one to five weeks
+     * After that updates will resume
+     * Users can set a time range when the computer will restart after an update has been installed.
+- Protections at the OS level include the following:
+  * Disabaling unnecessary ports and protocols
+  * Application allow list - a list of approved applications to run the OS so that any item not approved will not function
+  * Sandbox - a "container" in which an application can be run so that it does not impact the underlying OS
