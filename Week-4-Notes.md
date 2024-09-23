@@ -19,9 +19,9 @@
 **Protecting Endpoints**
 
 * Protection on computer end point can be accomplished through software installed on the end point, such as the following:
- * Antivirus, web browser protections, and monitoring and response systems.
+ *  Antivirus, web browser protections, and monitoring and response systems.
 * Antivirus (AV) software can examine a computer for file-based virus infections and monitor computer activity and scan new documents that might contain a virus
- * Log files created by AV products can provide info regarding attacks
+ *  Log files created by AV products can provide info regarding attacks
  * Older AV products user signature-based monitoring, called static analysis
  * A newer approach to AV is heuristic monitoring, called dynamic analysis.
 Web browsers offer the following security on endpoint computers
@@ -35,4 +35,4 @@ There are three types of monitoring and response systems for endpoint computers
 
 Endpoint detection and response (EDR) tools can aggregate data from multiple endpoint computers to a centralized database so that security professional can further investigate and gain a better picture of events
 * EDR tools can perform more sophisticated analytics that identify patterns an detect anomalies
- * This can help detect unusual or unrecognized activities by performing baseline comparisons of normal behaviour.
+ *  This can help detect unusual or unrecognized activities by performing baseline comparisons of normal behaviour.
